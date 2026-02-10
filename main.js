@@ -106,3 +106,47 @@ const sumFunc2 = (a, b) => a + b;
 
 const double = (x) => x * 2;
 
+let numberArr = [1, 2, 3, 4, 5];
+console.log(numberArr);
+
+console.log(numberArr[0]);
+console.log(numberArr[1]);
+
+const colorArr = [255, 130, 0];
+console.log(colorArr[0]);
+console.log(colorArr.at(-1));
+colorArr[1] = 255;
+console.log(colorArr);
+
+console.log(numberArr.length);
+
+numberArr.push(10);
+console.log(numberArr);
+
+numberArr.pop();
+console.log(numberArr);
+
+const emptyArr = [];
+emptyArr.push("Дамир", "Олег", "Артем");
+emptyArr.pop();
+console.log(emptyArr);
+
+let numbers2 = [10, 20, 30];
+for (let i = 0; i < numbers2.length; i++) {
+   console.log(numbers2[i]);
+}
+for (let value of numbers2) {
+   console.log(value);
+}
+let mixedArray = [1, "text", true, 3.14];
+console.log(mixedArray);
+
+console.log(numbers2.includes(1));
+console.log(numbers2.includes(2));
+console.log(fruits.includes("яблоко"));
+
+const cityArr = ["москва", "вашингтон", "токио"];
+if (cityArr.includes("москва")) {
+   console.log(cityArr.indexOf("москва"));
+}
+
