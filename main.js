@@ -150,3 +150,72 @@ if (cityArr.includes("москва")) {
    console.log(cityArr.indexOf("москва"));
 }
 
+let user2 = {
+   name: "ivan",
+   age: 20,
+   inStudent: true,
+};
+console.log(user2);
+
+console.log(user2.name);
+console.log(user2.age);
+console.log(user2["name"]);
+
+const book = {
+   title: "война и мир",
+   author: "толстой",
+   year: "19xx",
+};
+
+console.log(book.title);
+console.log(book.author);
+console.log(book.year);
+
+user2.age = 30;
+user2.name = "Кирилл";
+delete user2.inStudent;
+console.log(user2);
+
+let user2 = {
+   name: "Ivan",
+   age: 20,
+   isStudent: true,
+   sayHello: function () {
+      console.log(`Hello, my nae is ${name}`);
+   },
+};
+
+user2.sayHello();
+
+const car = {
+   brand: "bmw",
+   year: "2025",
+   getInfo: function () {
+      console.log(`бренд: ${this.brand}, год: ${this.year}`);
+   },
+};
+
+for (let key in user2) {
+   console.log(key + ": " + user2[key]);
+}
+
+const product = {
+   a: 1,
+   b: 2,
+   c: 3,
+};
+for (let key in product) {
+   console.log(key);
+}
+
+let student = {
+   name: "Григорий",
+   skills: ["HTML", "CSS", "JS"],
+   address: {
+      city: "Волжский",
+      street: "Пушкина",
+   },
+};
+
+console.log(student.skills[0]);
+console.log(student.address.city);
